@@ -1,0 +1,9 @@
+node_modules
+.next
+.vercel
+.env*
+
+# Local only: audit, planning, test tools and source assets
+docs
+qa
+scripts

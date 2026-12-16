@@ -1,0 +1,1371 @@
+{
+ "treatments": [
+  {
+   "id": "signature",
+   "cat": "Signature",
+   "name": "Jaens Signature Massage",
+   "desc": "Foot wash, singing bowl, meridian line massage and face acupressure in one long ritual.",
+   "img": "t-signature",
+   "prices": {
+    "center": [
+     [
+      "120",
+      1180
+     ]
+    ],
+    "shanti": [
+     [
+      "120",
+      1180
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bamboo",
+   "cat": "Signature",
+   "name": "Bamboo Massage",
+   "desc": "Warm bamboo tools, rhythmic massage and acupressure-inspired movement.",
+   "img": "t-bamboo",
+   "prices": {
+    "center": [
+     [
+      "105",
+      1055
+     ]
+    ],
+    "triloka": [
+     [
+      "105",
+      1055
+     ]
+    ],
+    "shanti": [
+     [
+      "105",
+      1055
+     ]
+    ]
+   }
+  },
+  {
+   "id": "synchronicity",
+   "cat": "Signature",
+   "name": "Synchronicity Massage",
+   "desc": "A four hands massage by two therapists moving in time.",
+   "img": "t-synchronicity",
+   "prices": {
+    "center": [
+     [
+      "90",
+      985
+     ],
+     [
+      "120",
+      1295
+     ]
+    ],
+    "triloka": [
+     [
+      "90",
+      985
+     ],
+     [
+      "120",
+      1295
+     ]
+    ],
+    "shanti": [
+     [
+      "90",
+      855
+     ],
+     [
+      "120",
+      1125
+     ]
+    ],
+    "bisma": [
+     [
+      "90",
+      985
+     ],
+     [
+      "120",
+      1295
+     ]
+    ]
+   }
+  },
+  {
+   "id": "healing",
+   "cat": "Massage",
+   "name": "Balinese Healing Touch",
+   "desc": "Long strokes and palm pressure that release tension.",
+   "img": "t-healing",
+   "prices": {
+    "center": [
+     [
+      "120",
+      995
+     ]
+    ],
+    "triloka": [
+     [
+      "120",
+      995
+     ]
+    ],
+    "shanti": [
+     [
+      "120",
+      895
+     ]
+    ],
+    "bisma": [
+     [
+      "120",
+      995
+     ]
+    ]
+   }
+  },
+  {
+   "id": "press-medium",
+   "cat": "Massage",
+   "name": "Intuitive Balinese Massage",
+   "desc": "Flowing strokes, pressure techniques and gentle stretching.",
+   "img": "press-medium",
+   "prices": {
+    "center": [
+     [
+      "90",
+      730
+     ]
+    ],
+    "triloka": [
+     [
+      "90",
+      730
+     ]
+    ],
+    "shanti": [
+     [
+      "90",
+      635
+     ]
+    ],
+    "bisma": [
+     [
+      "90",
+      730
+     ]
+    ]
+   }
+  },
+  {
+   "id": "press-light",
+   "cat": "Massage",
+   "name": "Aromatherapy Massage",
+   "desc": "Essential oils and gentle rhythmic techniques to calm the mind.",
+   "img": "press-light",
+   "prices": {
+    "center": [
+     [
+      "90",
+      860
+     ],
+     [
+      "120",
+      1055
+     ]
+    ],
+    "triloka": [
+     [
+      "90",
+      860
+     ],
+     [
+      "120",
+      1055
+     ]
+    ],
+    "shanti": [
+     [
+      "90",
+      745
+     ],
+     [
+      "120",
+      915
+     ]
+    ],
+    "bisma": [
+     [
+      "90",
+      860
+     ],
+     [
+      "120",
+      1055
+     ]
+    ]
+   }
+  },
+  {
+   "id": "press-firm",
+   "cat": "Massage",
+   "name": "Jaens Deep Tissue Massage",
+   "desc": "Firm, focused pressure and stretching for deeper muscle tension.",
+   "img": "press-firm",
+   "prices": {
+    "center": [
+     [
+      "90",
+      915
+     ],
+     [
+      "120",
+      1195
+     ]
+    ],
+    "triloka": [
+     [
+      "90",
+      915
+     ],
+     [
+      "120",
+      1195
+     ]
+    ],
+    "shanti": [
+     [
+      "90",
+      915
+     ],
+     [
+      "120",
+      1195
+     ]
+    ],
+    "bisma": [
+     [
+      "90",
+      915
+     ],
+     [
+      "120",
+      1195
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hotstone",
+   "cat": "Massage",
+   "name": "Hot Stone Massage",
+   "desc": "Smooth heated stones that relax tight muscles.",
+   "img": "t-hotstone",
+   "prices": {
+    "center": [
+     [
+      "90",
+      865
+     ],
+     [
+      "120",
+      985
+     ]
+    ],
+    "triloka": [
+     [
+      "90",
+      865
+     ],
+     [
+      "120",
+      985
+     ]
+    ],
+    "shanti": [
+     [
+      "90",
+      765
+     ],
+     [
+      "120",
+      945
+     ]
+    ],
+    "bisma": [
+     [
+      "90",
+      865
+     ],
+     [
+      "120",
+      985
+     ]
+    ]
+   }
+  },
+  {
+   "id": "press-back",
+   "cat": "Massage",
+   "name": "Back Relief Massage",
+   "desc": "Focused work on the back, neck and shoulders.",
+   "img": "press-back",
+   "prices": {
+    "center": [
+     [
+      "60",
+      499
+     ]
+    ],
+    "triloka": [
+     [
+      "60",
+      499
+     ]
+    ],
+    "shanti": [
+     [
+      "60",
+      499
+     ]
+    ],
+    "bisma": [
+     [
+      "60",
+      499
+     ]
+    ]
+   }
+  },
+  {
+   "id": "press-feet",
+   "cat": "Massage",
+   "name": "Foot Harmony Ritual",
+   "desc": "A focused foot massage that refreshes tired lower legs.",
+   "img": "press-feet",
+   "prices": {
+    "center": [
+     [
+      "60",
+      395
+     ],
+     [
+      "90",
+      499
+     ]
+    ],
+    "triloka": [
+     [
+      "60",
+      395
+     ],
+     [
+      "90",
+      499
+     ]
+    ],
+    "shanti": [
+     [
+      "60",
+      395
+     ]
+    ],
+    "bisma": [
+     [
+      "60",
+      395
+     ],
+     [
+      "90",
+      499
+     ]
+    ]
+   }
+  },
+  {
+   "id": "foottherapy",
+   "cat": "Massage",
+   "name": "Ultimate Foot Therapy",
+   "desc": "Foot reflexology-inspired care for tired feet.",
+   "img": "t-foottherapy",
+   "prices": {
+    "center": [
+     [
+      "60",
+      395
+     ],
+     [
+      "90",
+      499
+     ]
+    ],
+    "triloka": [
+     [
+      "60",
+      395
+     ],
+     [
+      "90",
+      499
+     ]
+    ],
+    "shanti": [
+     [
+      "60",
+      395
+     ]
+    ],
+    "bisma": [
+     [
+      "60",
+      395
+     ],
+     [
+      "90",
+      499
+     ]
+    ]
+   }
+  },
+  {
+   "id": "royal",
+   "cat": "Body",
+   "name": "Royal Balinese Body Ritual",
+   "desc": "Massage, natural body scrub and hydrating mask, head to toe.",
+   "img": "t-royal",
+   "prices": {
+    "center": [
+     [
+      "150",
+      1265
+     ]
+    ],
+    "triloka": [
+     [
+      "150",
+      1265
+     ]
+    ],
+    "shanti": [
+     [
+      "150",
+      995
+     ]
+    ],
+    "bisma": [
+     [
+      "150",
+      1265
+     ]
+    ]
+   }
+  },
+  {
+   "id": "scrub",
+   "cat": "Body",
+   "name": "Body Massage & Scrub",
+   "desc": "A relaxing massage, then a scrub that leaves skin fresh and soft.",
+   "img": "t-scrub",
+   "prices": {
+    "center": [
+     [
+      "135",
+      995
+     ]
+    ],
+    "triloka": [
+     [
+      "135",
+      995
+     ]
+    ],
+    "shanti": [
+     [
+      "135",
+      845
+     ]
+    ],
+    "bisma": [
+     [
+      "135",
+      995
+     ]
+    ]
+   }
+  },
+  {
+   "id": "mask",
+   "cat": "Body",
+   "name": "Body Massage & Mask",
+   "desc": "A soothing massage with a nourishing body mask.",
+   "img": "t-mask",
+   "prices": {
+    "center": [
+     [
+      "135",
+      1055
+     ]
+    ],
+    "triloka": [
+     [
+      "135",
+      1055
+     ]
+    ],
+    "shanti": [
+     [
+      "135",
+      845
+     ]
+    ],
+    "bisma": [
+     [
+      "135",
+      1055
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rna",
+   "cat": "Beauty",
+   "name": "Radical New Age Facial",
+   "desc": "A premium facial that refreshes tired skin and adds hydration.",
+   "img": "t-rna",
+   "prices": {
+    "center": [
+     [
+      "90",
+      945
+     ]
+    ],
+    "triloka": [
+     [
+      "90",
+      945
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cr",
+   "cat": "Beauty",
+   "name": "Calm & Refreshing Facial",
+   "desc": "Soothing care for tired or sensitive-feeling skin.",
+   "img": "t-cr",
+   "prices": {
+    "center": [
+     [
+      "90",
+      895
+     ]
+    ],
+    "triloka": [
+     [
+      "90",
+      895
+     ]
+    ]
+   }
+  },
+  {
+   "id": "detox",
+   "cat": "Beauty",
+   "name": "Detox Facial",
+   "desc": "Cleanses impurities and removes excess oil.",
+   "img": "t-detox",
+   "prices": {
+    "triloka": [
+     [
+      "90",
+      895
+     ]
+    ]
+   }
+  },
+  {
+   "id": "oceanic",
+   "cat": "Beauty",
+   "name": "Oceanic Youth Glow Facial",
+   "desc": "A glow-focused facial for fresher, smoother skin.",
+   "img": "t-oceanic",
+   "prices": {
+    "shanti": [
+     [
+      "90",
+      915
+     ]
+    ]
+   }
+  },
+  {
+   "id": "organic",
+   "cat": "Beauty",
+   "name": "Organic Facial",
+   "desc": "Gentle, natural-inspired ingredients that cleanse and nourish.",
+   "img": "t-organic",
+   "prices": {
+    "center": [
+     [
+      "90",
+      655
+     ]
+    ],
+    "triloka": [
+     [
+      "90",
+      655
+     ]
+    ],
+    "bisma": [
+     [
+      "90",
+      655
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rejuvenate",
+   "cat": "Beauty",
+   "name": "Rejuvenate Facial",
+   "desc": "Refreshes tired-looking skin and improves hydration.",
+   "img": "t-rejuvenate",
+   "prices": {
+    "center": [
+     [
+      "60",
+      595
+     ]
+    ],
+    "triloka": [
+     [
+      "60",
+      595
+     ]
+    ],
+    "shanti": [
+     [
+      "60",
+      525
+     ]
+    ],
+    "bisma": [
+     [
+      "60",
+      595
+     ]
+    ]
+   }
+  },
+  {
+   "id": "refresh",
+   "cat": "Beauty",
+   "name": "Refresh Natural Facial",
+   "desc": "A lighter facial that cleanses and hydrates.",
+   "img": "t-refresh",
+   "prices": {
+    "center": [
+     [
+      "60",
+      495
+     ]
+    ],
+    "triloka": [
+     [
+      "60",
+      495
+     ]
+    ],
+    "shanti": [
+     [
+      "60",
+      375
+     ]
+    ],
+    "bisma": [
+     [
+      "60",
+      495
+     ]
+    ]
+   }
+  },
+  {
+   "id": "honey",
+   "cat": "Beauty",
+   "name": "Honey & Cucumber Facial",
+   "desc": "Cooling honey and cucumber care after a sunny day.",
+   "img": "t-honey",
+   "prices": {
+    "center": [
+     [
+      "60",
+      495
+     ]
+    ],
+    "triloka": [
+     [
+      "60",
+      495
+     ]
+    ],
+    "shanti": [
+     [
+      "60",
+      375
+     ]
+    ],
+    "bisma": [
+     [
+      "60",
+      495
+     ]
+    ]
+   }
+  },
+  {
+   "id": "creambath",
+   "cat": "Hair",
+   "name": "Hair Creambath",
+   "desc": "Nourishing cream, a soothing scalp massage and a normal dry.",
+   "img": "t-creambath",
+   "prices": {
+    "center": [
+     [
+      "90",
+      545
+     ]
+    ],
+    "triloka": [
+     [
+      "90",
+      545
+     ]
+    ],
+    "shanti": [
+     [
+      "90",
+      475
+     ]
+    ],
+    "bisma": [
+     [
+      "90",
+      545
+     ]
+    ]
+   }
+  },
+  {
+   "id": "scalp",
+   "cat": "Hair",
+   "name": "Healthy Scalp Treatment, Milbon",
+   "desc": "A Milbon Japan scalp treatment with a relaxing massage.",
+   "img": "t-scalp",
+   "prices": {
+    "center": [
+     [
+      "90",
+      1010
+     ]
+    ],
+    "triloka": [
+     [
+      "90",
+      1010
+     ]
+    ]
+   }
+  },
+  {
+   "id": "washloreal",
+   "cat": "Hair",
+   "name": "Hair Wash & Dry, L’Oréal",
+   "desc": "A cleansing wash that leaves hair soft and light.",
+   "img": "t-washloreal",
+   "prices": {
+    "center": [
+     [
+      "60",
+      345
+     ]
+    ],
+    "triloka": [
+     [
+      "60",
+      345
+     ]
+    ],
+    "shanti": [
+     [
+      "60",
+      275
+     ]
+    ],
+    "bisma": [
+     [
+      "60",
+      345
+     ]
+    ]
+   }
+  },
+  {
+   "id": "washmilbon",
+   "cat": "Hair",
+   "name": "Hair Wash & Dry, Milbon",
+   "desc": "A premium Milbon Japan wash for softer, smoother hair.",
+   "img": "t-washmilbon",
+   "prices": {
+    "center": [
+     [
+      "60",
+      525
+     ]
+    ],
+    "triloka": [
+     [
+      "60",
+      525
+     ]
+    ]
+   }
+  },
+  {
+   "id": "washdavines",
+   "cat": "Hair",
+   "name": "Hair Wash & Dry, Davines",
+   "desc": "A refreshing wash with Davines Italy products.",
+   "img": "t-washdavines",
+   "prices": {
+    "center": [
+     [
+      "60",
+      545
+     ]
+    ],
+    "triloka": [
+     [
+      "60",
+      545
+     ]
+    ]
+   }
+  },
+  {
+   "id": "washolaplex",
+   "cat": "Hair",
+   "name": "Hair Wash & Dry, Olaplex",
+   "desc": "A restorative wash that makes hair more manageable.",
+   "img": "t-washolaplex",
+   "prices": {
+    "triloka": [
+     [
+      "60",
+      545
+     ]
+    ]
+   }
+  },
+  {
+   "id": "davines",
+   "cat": "Hair",
+   "name": "Davines Hair & Scalp Mask",
+   "desc": "A Davines Italy mask for hair that feels stronger and softer.",
+   "img": "t-davines",
+   "prices": {
+    "center": [
+     [
+      "105 – 120",
+      1055
+     ]
+    ],
+    "triloka": [
+     [
+      "105 – 120",
+      1055
+     ]
+    ]
+   }
+  },
+  {
+   "id": "davinesxl",
+   "cat": "Hair",
+   "name": "Davines Mask, extra long hair",
+   "desc": "The Davines Italy mask with more time for extra long hair.",
+   "img": "t-davinesxl",
+   "prices": {
+    "center": [
+     [
+      "120 – 150",
+      1145
+     ]
+    ],
+    "triloka": [
+     [
+      "120 – 150",
+      1145
+     ]
+    ]
+   }
+  },
+  {
+   "id": "olaplexmask",
+   "cat": "Hair",
+   "name": "Olaplex Smooth Mask",
+   "desc": "An intensive Olaplex mask for softer, smoother hair.",
+   "img": "t-olaplexmask",
+   "prices": {
+    "triloka": [
+     [
+      "105 – 120",
+      1055
+     ]
+    ]
+   }
+  },
+  {
+   "id": "olaplexxl",
+   "cat": "Hair",
+   "name": "Olaplex Mask, extra long hair",
+   "desc": "The Olaplex mask with more time for extra long hair.",
+   "img": "t-olaplexxl",
+   "prices": {
+    "triloka": [
+     [
+      "150",
+      1145
+     ]
+    ]
+   }
+  }
+ ],
+ "packages": [
+  {
+   "id": "pkg-5",
+   "name": "Stress Relief",
+   "img": "p-5",
+   "minutes": 210,
+   "for": "solo",
+   "includes": [
+    "90' Intuitive Balinese Massage",
+    "60' Facial",
+    "60' Creambath"
+   ],
+   "prices": {
+    "center": [
+     [
+      "210",
+      1420
+     ]
+    ],
+    "triloka": [
+     [
+      "210",
+      1420
+     ]
+    ],
+    "bisma": [
+     [
+      "210",
+      1420
+     ]
+    ],
+    "shanti": [
+     [
+      "210",
+      1235
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pkg-6",
+   "name": "Holistic & Beauty",
+   "img": "p-6",
+   "minutes": 240,
+   "for": "solo",
+   "includes": [
+    "60' Balinese Healing Touch",
+    "45' Body Scrub",
+    "60' Facial",
+    "60' Creambath",
+    "15' Bubble Bath"
+   ],
+   "prices": {
+    "center": [
+     [
+      "240",
+      1645
+     ]
+    ],
+    "triloka": [
+     [
+      "240",
+      1645
+     ]
+    ],
+    "bisma": [
+     [
+      "240",
+      1645
+     ]
+    ],
+    "shanti": [
+     [
+      "240",
+      1430
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pkg-7",
+   "name": "Radja Nenda",
+   "img": "p-7",
+   "minutes": 240,
+   "for": "solo",
+   "includes": [
+    "60' Synchronicity Massage (4 Hands Massage)",
+    "45' Body Scrub",
+    "15' Bubble Bath",
+    "60' Facial",
+    "60' Creambath"
+   ],
+   "prices": {
+    "center": [
+     [
+      "240",
+      1955
+     ]
+    ],
+    "triloka": [
+     [
+      "240",
+      1955
+     ]
+    ],
+    "bisma": [
+     [
+      "240",
+      1955
+     ]
+    ],
+    "shanti": [
+     [
+      "240",
+      1650
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pkg-8",
+   "name": "Radja Jaens",
+   "img": "p-8",
+   "minutes": 315,
+   "for": "solo",
+   "includes": [
+    "60' Balinese Healing Touch",
+    "45' Body Scrub",
+    "15' Body Mask",
+    "15' Bubble Bath",
+    "60' Facial",
+    "60' Creambath",
+    "60' Ultimate Foot Therapy"
+   ],
+   "prices": {
+    "center": [
+     [
+      "315",
+      2295
+     ]
+    ],
+    "triloka": [
+     [
+      "315",
+      2295
+     ]
+    ],
+    "bisma": [
+     [
+      "315",
+      2295
+     ]
+    ],
+    "shanti": [
+     [
+      "315",
+      1925
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pkg-16",
+   "name": "Ultimate Relax & Glow",
+   "img": "p-16",
+   "minutes": 255,
+   "for": "solo",
+   "includes": [
+    "Relaxation Body Massage & Scrub",
+    "60' Rejuvenated Facial",
+    "60' Ultimate Foot Therapy"
+   ],
+   "prices": {
+    "bisma": [
+     [
+      "255",
+      1840
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pkg-4",
+   "name": "Honeymoon",
+   "img": "p-4",
+   "minutes": 150,
+   "for": "unclear",
+   "includes": [
+    "150' Relaxation Body Massage & Scrub",
+    "Body Mask",
+    "Bubble Bath"
+   ],
+   "prices": {
+    "shanti": [
+     [
+      "150",
+      1895
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pkg-9",
+   "name": "Rama Shinta",
+   "img": "p-9",
+   "minutes": 165,
+   "for": "couple",
+   "includes": [
+    "90' Intuitive Balinese Massage",
+    "60' Body Scrub and Bubble Bath With Rose Petals",
+    "15' Body Mask",
+    "Coconut Drink",
+    "Fruit Salad"
+   ],
+   "prices": {
+    "center": [
+     [
+      "165",
+      3595
+     ]
+    ],
+    "triloka": [
+     [
+      "165",
+      3595
+     ]
+    ],
+    "bisma": [
+     [
+      "165",
+      3595
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pkg-10",
+   "name": "Ease Sun Burn With Love",
+   "img": "p-10",
+   "minutes": 210,
+   "for": "couple",
+   "includes": [
+    "90' Intuitive Balinese Massage",
+    "15' Body Mask",
+    "15' Bubble Bath With Rose Petals",
+    "90' Calm & Refreshing Facial (CR)",
+    "Chocolate Cake",
+    "Hot Ginger Tea"
+   ],
+   "prices": {
+    "center": [
+     [
+      "210",
+      4330
+     ]
+    ],
+    "triloka": [
+     [
+      "210",
+      4330
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pkg-11",
+   "name": "Love Essential",
+   "img": "p-11",
+   "minutes": 225,
+   "for": "couple",
+   "includes": [
+    "120' Hot Stone Massage",
+    "90' Radical New Age Facial (RNA)",
+    "15' Bubble Bath With Rose Petals",
+    "Young Coconut Water and Fruit Salad"
+   ],
+   "prices": {
+    "center": [
+     [
+      "225",
+      4720
+     ]
+    ],
+    "triloka": [
+     [
+      "225",
+      4720
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pkg-14",
+   "name": "Holy Nourishing",
+   "img": "p-14",
+   "minutes": 240,
+   "for": "couple",
+   "includes": [
+    "90' Intuitive Balinese Massage",
+    "15' Body Mask",
+    "15' Bubble Bath With Rose Petals",
+    "60' Ultimate Foot Therapy",
+    "60' Hair Creambath by Loreal",
+    "Fruit Salad",
+    "Sundae Ice Cream",
+    "Hot Ginger Tea"
+   ],
+   "prices": {
+    "center": [
+     [
+      "240",
+      4135
+     ]
+    ],
+    "triloka": [
+     [
+      "240",
+      4135
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pkg-13",
+   "name": "Mood Booster Premium",
+   "img": "p-13",
+   "minutes": 270,
+   "for": "couple",
+   "includes": [
+    "90' Aromatherapy Massage",
+    "15' Body Mask",
+    "60' Ultimate Foot Therapy",
+    "90' Hair Creambath by Loreal",
+    "15' Bubble Bath With Rose Petals",
+    "Honey Sundae Ice Cream",
+    "Fruit Salad",
+    "Lemon & Honey Hot Drink"
+   ],
+   "prices": {
+    "center": [
+     [
+      "270",
+      4465
+     ]
+    ],
+    "triloka": [
+     [
+      "270",
+      4465
+     ]
+    ],
+    "bisma": [
+     [
+      "270",
+      4465
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pkg-15",
+   "name": "Signature Hair & Body",
+   "img": "p-15",
+   "minutes": 270,
+   "for": "couple",
+   "includes": [
+    "90' Synchronicity Massage",
+    "15' Body Mask",
+    "15' Bubble Bath With Rose Petals",
+    "90' Refreshing Healthy Scalp Treatment by Milbon Japan",
+    "60' Ultimate Foot Therapy",
+    "Fruit Salad",
+    "Young Coconut Water"
+   ],
+   "prices": {
+    "center": [
+     [
+      "270",
+      5940
+     ]
+    ],
+    "triloka": [
+     [
+      "270",
+      5940
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pkg-12",
+   "name": "Ritual Care From Head to Feet",
+   "img": "p-12",
+   "minutes": 405,
+   "for": "couple",
+   "includes": [
+    "90' Intuitive Balinese Massage",
+    "60' Body Scrub and Bubble Bath With Rose Petals",
+    "15' Body Mask",
+    "90' Calm & Refreshing Facial (CR)",
+    "90' Hair Creambath by Loreal",
+    "60' Ultimate Foot Therapy",
+    "Chocolate Cake and Young Coconut Water",
+    "Fruit Salad"
+   ],
+   "prices": {
+    "center": [
+     [
+      "405",
+      6710
+     ]
+    ],
+    "triloka": [
+     [
+      "405",
+      6710
+     ]
+    ]
+   }
+  }
+ ]
+}
